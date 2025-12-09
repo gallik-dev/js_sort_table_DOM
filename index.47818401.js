@@ -1,0 +1,2 @@
+var e=document.querySelector("thead"),r=document.querySelector("tbody"),t=e.querySelectorAll("th"),c=Array.from(r.querySelectorAll("tr"));t.forEach(function(e,t){e.addEventListener("click",function(){c.sort(function(e,r){var c=e.children[t].textContent.trim(),n=r.children[t].textContent.trim();return 2===t?Number(c)-Number(n):3===t?Number(c.replace(/,/g,"").replace("$",""))-Number(n.replace(/,/g,"").replace("$","")):c.localeCompare(n)}),c.forEach(function(e){return r.append(e)})})});
+//# sourceMappingURL=index.47818401.js.map
